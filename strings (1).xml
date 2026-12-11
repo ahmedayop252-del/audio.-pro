@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AUDIO PRO</string>
+    <string name="playback_channel_name">Audio Playback</string>
+    <string name="playback_channel_description">Media controls for AUDIO PRO local music playback</string>
+</resources>

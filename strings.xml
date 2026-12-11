@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AUDIO PRO</string>
+    <string name="playback_channel_name">تشغيل الصوت</string>
+    <string name="playback_channel_description">أزرار التحكم في تشغيل الموسيقى لتطبيق AUDIO PRO</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AUDIO PRO",
+  "description": "Offline local music and audio player with Media3 ExoPlayer, 5-band equalizer, bass boost, sleep timer, playlists, favorites, and full Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
